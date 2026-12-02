@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Delfi Nails · Turnos de manicura en Santa Fe</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0a0a;--surf:#171717;--surf2:#232323;--text:#f5f5f5;--mute:#9a9a9a;--acc:#f5f5f5;--rose:#cccccc;--line:rgba(255,255,255,.08);
+--serif:'Cormorant Garamond',Georgia,serif;--sans:'Jost',system-ui,sans-serif;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(84px + env(safe-area-inset-top,0px));height:auto}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);font-weight:300;line-height:1.6;overflow-x:hidden}
+h1,h2,h3{font-family:var(--serif);font-weight:500;margin:0;line-height:1.1}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+section{padding:72px 0}
+h2{font-size:clamp(2rem,6vw,3rem);margin-bottom:8px}
+.sub{color:var(--mute);margin:0 0 32px;max-width:48ch}
+.btn{display:inline-block;background:var(--acc);color:#0a0a0a;border:0;border-radius:999px;padding:14px 28px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;box-shadow:0 0 28px rgba(255,255,255,.15);transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 0 40px rgba(255,255,255,.3)}
+#waLink{margin-top:12px;text-align:center}#waLink:not([hidden]){display:block}
+.btn.ghost{color:var(--text);background:transparent;border:1px solid var(--acc);box-shadow:none}
+.btn[disabled]{opacity:.4;cursor:not-allowed;transform:none}
+/* header */
+header{position:fixed;top:0;left:0;right:0;z-index:20;padding-top:env(safe-area-inset-top,0px);background:rgba(11,14,20,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px}
+.logo{display:flex;align-items:baseline;gap:8px}
+.logo b{font-family:var(--serif);font-size:2.6rem;font-weight:500}
+.logo span{font-size:.85rem;letter-spacing:.4em;color:var(--mute);text-transform:uppercase}
+.menu{display:none;gap:28px;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase}
+.menu a:hover{color:var(--acc)}
+.nav .btn{padding:10px 18px;font-size:.7rem}
+@media(min-width:760px){.menu{display:flex}}
+/* hero */
+.hero{min-height:0;display:flex;align-items:center;padding:104px 0 40px;position:relative;overflow:hidden;background:radial-gradient(60% 50% at 80% 20%,rgba(255,255,255,.09),transparent 70%),radial-gradient(50% 40% at 10% 90%,rgba(255,255,255,.05),transparent 70%)}
+.brand{font-family:var(--serif);font-size:clamp(2.8rem,11vw,5rem);letter-spacing:.02em;line-height:1;margin-bottom:10px}
+.hero h1{font-size:clamp(2rem,8vw,3.6rem);max-width:14ch;letter-spacing:-.01em}
+.hero h1 em{font-style:italic;color:var(--acc)}
+.hero p{color:var(--mute);letter-spacing:.2em;text-transform:uppercase;font-size:.78rem;margin:14px 0 22px}
+.spark{position:absolute;color:var(--acc);animation:tw 3.2s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.2;transform:scale(.8)}50%{opacity:1;transform:scale(1.1)}}
+/* services */
+.grid{display:grid;gap:12px}
+@media(min-width:640px){.grid{grid-template-columns:1fr 1fr}}
+.card{display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--surf);border:1px solid var(--line);border-radius:18px;padding:18px 20px}
+.card h3{font-size:1.4rem}
+.card small{color:var(--mute);font-size:.8rem}
+.price{font-family:var(--serif);font-size:1.5rem;color:var(--acc);white-space:nowrap}
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;border-radius:18px;overflow:hidden;margin-bottom:28px}
+.tile{aspect-ratio:1;position:relative;background:linear-gradient(160deg,#e2b9a0,#c99578);display:flex;align-items:center;justify-content:center;gap:6%;overflow:hidden}
+.tile:nth-child(even){background:linear-gradient(160deg,#d6a88f,#b8806a)}
+.tile i{display:block;width:17%;height:34%;border-radius:50% 50% 46% 46%;background:var(--c);box-shadow:inset -3px -4px 8px rgba(0,0,0,.2),inset 3px 3px 6px rgba(255,255,255,.35)}
+.tile i:nth-child(2){height:40%;margin-top:-12%}.tile i:nth-child(3){height:38%;margin-top:-8%}
+.tile b{position:absolute;bottom:6px;left:8px;font-weight:400;font-size:.62rem;letter-spacing:.1em;color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.6)}
+.note{font-size:.78rem;color:var(--mute);margin:-16px 0 24px}
+/* booking */
+#turnos{background:linear-gradient(180deg,transparent,rgba(255,255,255,.03),transparent)}
+.step{background:var(--surf);border:1px solid var(--line);border-radius:22px;padding:22px;margin-bottom:16px}
+.step h3{font-size:1.5rem;margin-bottom:14px}
+.step h3 span{color:var(--acc);margin-right:8px}
+.opts{display:grid;gap:10px}
+@media(min-width:640px){.opts{grid-template-columns:1fr 1fr}}
+.opt{display:flex;justify-content:space-between;align-items:center;gap:10px;text-align:left;background:var(--surf2);border:1px solid var(--line);border-radius:14px;padding:14px 16px;transition:border-color .2s,background .2s}
+.opt[aria-pressed=true]{border-color:var(--acc);background:rgba(255,255,255,.12)}
+.opt .n{display:block}.opt .p{color:var(--acc);font-family:var(--serif);font-size:1.2rem;white-space:nowrap}
+.opt .chk{width:20px;height:20px;border-radius:50%;border:1.5px solid var(--mute);flex:none;display:grid;place-items:center;font-size:.7rem;margin-right:2px}
+.opt[aria-pressed=true] .chk{background:var(--acc);border-color:var(--acc);color:#0a0a0a}
+.opt[aria-pressed=true] .chk::after{content:"✓"}
+.total{margin-top:14px;display:flex;justify-content:space-between;font-family:var(--serif);font-size:1.4rem;border-top:1px solid var(--line);padding-top:12px}
+.total b{color:var(--acc);font-weight:500}
+.cal-h{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.cal-h button{background:var(--surf2);border:1px solid var(--line);border-radius:50%;width:38px;height:38px}
+.cal-h button:disabled{opacity:.3;cursor:not-allowed}
+.cal-h strong{font-family:var(--serif);font-size:1.4rem;font-weight:500;text-transform:capitalize}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}
+.cal .dn{font-size:.7rem;color:var(--mute);padding:4px 0}
+.cal button{aspect-ratio:1;border-radius:12px;border:1px solid transparent;background:var(--surf2);font-size:.9rem}
+.cal button:disabled{background:transparent;color:#4a4a4a;cursor:not-allowed;text-decoration:line-through}
+.cal button[aria-pressed=true]{background:var(--acc);color:#0a0a0a}
+.cal .e{visibility:hidden}
+.slots{display:flex;flex-wrap:wrap;gap:10px}
+.slots button{background:var(--surf2);border:1px solid var(--line);border-radius:999px;padding:10px 18px}
+.slots button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#0a0a0a}
+.slots button:disabled{opacity:.35;cursor:not-allowed;text-decoration:line-through}
+.hint{color:var(--mute);font-size:.88rem;margin:0}
+label{display:block;font-size:.85rem;color:var(--mute);margin:0 0 6px}
+input,textarea{width:100%;background:var(--surf2);border:1px solid var(--line);border-radius:12px;color:var(--text);padding:13px 14px;font:inherit;margin-bottom:14px}
+textarea{min-height:90px;resize:vertical}
+.err{color:#ffffff;font-size:.88rem;min-height:1.4em;margin:0 0 12px}
+.sum{background:var(--surf2);border-radius:14px;padding:14px 16px;font-size:.92rem;margin-bottom:14px;white-space:pre-line}
+/* hours + location */
+table{width:100%;border-collapse:collapse}
+td{padding:13px 4px;border-bottom:1px solid var(--line)}
+td:last-child{text-align:right;color:var(--acc);font-family:var(--serif);font-size:1.15rem}
+tr.today td:first-child{color:var(--acc)}
+.loc{display:grid;gap:24px}
+@media(min-width:760px){.loc{grid-template-columns:1fr 1fr}}
+.map{border-radius:22px;border:1px solid var(--line);min-height:240px;background:radial-gradient(circle at 50% 45%,rgba(255,255,255,.12),transparent 55%),repeating-linear-gradient(0deg,transparent 0 38px,var(--line) 38px 39px),repeating-linear-gradient(90deg,transparent 0 38px,var(--line) 38px 39px),var(--surf);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:24px}
+.pin{font-size:2.2rem;filter:drop-shadow(0 0 14px var(--acc))}
+footer{border-top:1px solid var(--line);padding:40px 0 100px;text-align:center;color:var(--mute);font-size:.9rem}
+footer .links{display:flex;gap:22px;justify-content:center;margin:16px 0;flex-wrap:wrap}
+footer .links a:hover{color:var(--acc)}
+.wa{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:30;width:58px;height:58px;border-radius:50%;background:#f5f5f5;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.45)}
+.wa svg{width:30px;height:30px;fill:#0a0a0a}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a href="#inicio" class="logo"><b>DM</b><span>Nails</span></a>
+  <nav class="menu"><a href="#servicios">Servicios</a><a href="#turnos">Turnos</a><a href="#ubicacion">Ubicación</a></nav>
+  <a href="#turnos" class="btn">Sacar turno</a>
+</div></header>
+
+<main>
+<section class="hero" id="inicio"><div class="wrap">
+  <span class="spark" style="top:22%;right:14%;font-size:2rem">✦</span>
+  <span class="spark" style="top:60%;right:30%;font-size:1rem;animation-delay:1s">✦</span>
+  <span class="spark" style="top:35%;right:42%;font-size:.8rem;animation-delay:2s">✦</span>
+  <div class="brand">Delfi Nails</div>
+  <h1>Tu próximo set empieza <em>acá.</em></h1>
+  <p>Soft Gel · Kapping · Nail Art</p>
+  <a href="#turnos" class="btn">Reservar turno</a>
+</div></section>
+
+<section id="servicios"><div class="wrap">
+  <h2>Servicios y precios</h2>
+  <p class="sub">Elegí lo que te gustaría hacerte. Podés combinar más de uno al reservar.</p>
+  <div class="grid" id="svcList"></div>
+</div></section>
+
+<section id="turnos"><div class="wrap">
+  <h2>Sacá tu turno</h2>
+  <p class="sub">Cuatro pasos y listo. Al final se abre WhatsApp con todo cargado para Delfi.</p>
+
+  <div class="step"><h3><span>1</span>Elegí tu servicio</h3>
+    <div class="opts" id="svcOpts"></div>
+    <div class="total"><span>Total estimado</span><b id="total">$0</b></div>
+  </div>
+
+  <div class="step"><h3><span>2</span>Elegí el día</h3>
+    <div class="cal-h"><button id="prev" aria-label="Mes anterior">‹</button><strong id="mes"></strong><button id="next" aria-label="Mes siguiente">›</button></div>
+    <div class="cal" id="cal"></div>
+  </div>
+
+  <div class="step"><h3><span>3</span>Elegí el horario</h3>
+    <p class="hint" id="slotHint">Primero elegí un día.</p>
+    <div class="slots" id="slots"></div>
+  </div>
+
+  <div class="step"><h3><span>4</span>Tus datos</h3>
+    <label for="nombre">Nombre y apellido *</label>
+    <input id="nombre" autocomplete="name" placeholder="Ej: Lucía Gómez">
+    <label for="coment">Comentarios (opcional)</label>
+    <textarea id="coment" placeholder="Colores, forma, detalles que querés..."></textarea>
+    <label for="foto">Foto del diseño que te gustaría (opcional)</label>
+    <input id="foto" type="file" accept="image/*">
+    <img id="prevFoto" alt="Vista previa del diseño elegido" hidden style="max-width:100%;max-height:220px;border-radius:14px;margin:0 0 10px">
+    <p class="hint" id="fotoNota" hidden style="margin-bottom:14px">WhatsApp no deja adjuntar fotos automáticamente: cuando se abra el chat, tocá el clip 📎 y mandá esta misma foto a Delfi.</p>
+    <div class="sum" id="sum" hidden></div>
+    <p class="err" id="err" role="alert"></p>
+    <a class="btn" id="waLink" href="#" target="_blank" rel="noopener">Confirmar turno por WhatsApp</a>
+  </div>
+</div></section>
+
+<section id="horarios"><div class="wrap">
+  <h2>Horarios de atención</h2>
+  <p class="sub">Los turnos duran 2 horas.</p>
+  <table id="hrs"></table>
+</div></section>
+
+<section id="ubicacion"><div class="wrap loc">
+  <div>
+    <h2>Ubicación</h2>
+    <p class="sub">Güemes 5345, Santa Fe Capital.<br>Te esperamos con turno.</p>
+    <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=G%C3%BCemes%205345%2C%20Santa%20Fe%20Capital%2C%20Argentina">Cómo llegar</a>
+  </div>
+  <div class="map"><span class="pin">📍</span><strong style="font-family:var(--serif);font-size:1.5rem;font-weight:500">Güemes 5345</strong><span style="color:var(--mute)">Santa Fe Capital</span>
+    <a class="btn ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=G%C3%BCemes%205345%2C%20Santa%20Fe%20Capital%2C%20Argentina">Abrir en Google Maps</a></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div class="logo" style="justify-content:center"><b>DM</b><span>Nails</span></div>
+  <div class="links"><a href="https://www.instagram.com/delf.iinails" target="_blank" rel="noopener">@delf.iinails</a><a href="https://wa.me/5493425696731" target="_blank" rel="noopener">WhatsApp</a><span>Güemes 5345, Santa Fe Capital</span></div>
+  <div>Tu próximo set empieza acá.</div>
+</div></footer>
+
+<a class="wa" href="https://wa.me/5493425696731" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.2-.7-2.7-1.1-4.4-3.8-4.5-4-.1-.2-1.1-1.4-1.1-2.7s.7-1.9.9-2.2c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.4-.4.4c-.1.2-.3.3-.1.6.2.3.7 1.2 1.5 1.9 1 .9 1.900 1.200 2.200 1.300.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.600-.1l1.900.9c.3.1.5.2.5.3.1.2.1.8-.1 1.400z"/></svg></a>
+
+<script>
+const SERV=[["Esculpidas Polygel",35000,""],["Soft Gel",32000,""],["Kapping Polygel",28000,""],["Kapping Gel",25000,""],["Semipermanentes",22000,""],["Manicuría rusa (sin esmaltar)",17000,""],["Retirado de otro salón",8000,""],["Piedrería",5000,"en total, no es por uña"],["Arreglos de uñas",5000,"c/u"],["Construcción de uñas",3500,""]];
+const fmt=n=>"$"+n.toLocaleString("es-AR");
+const DIAS=["Domingo","Lunes","Martes","Miércoles","Jueves","Viernes","Sábado"];
+const HORAS={0:[],1:[9,11,13,15],2:[9,11,13,15,17],3:[9,11,13,15],4:[9,11,13,15,17],5:[9,11,13,15,17],6:[9,11]};
+const ATIENDE={0:"Cerrado",1:"9:00 a 15:00",2:"9:00 a 17:00",3:"9:00 a 15:00",4:"9:00 a 17:00",5:"9:00 a 17:00",6:"9:00 a 12:00"};
+const $=id=>document.getElementById(id);
+const sel=new Set();let fecha=null,hora=null;
+const today=new Date();today.setHours(0,0,0,0);
+let view=new Date(today.getFullYear(),today.getMonth(),1);
+
+// servicios
+$("svcList").innerHTML=SERV.map(s=>`<div class="card"><div><h3>${s[0]}</h3>${s[2]?`<small>${s[2]}</small>`:""}</div><span class="price">${fmt(s[1])}</span></div>`).join("");
+$("svcOpts").innerHTML=SERV.map((s,i)=>`<button class="opt" data-i="${i}" aria-pressed="false"><span class="chk"></span><span class="n" style="flex:1">${s[0]}${s[2]?`<br><small style="color:var(--mute)">${s[2]}</small>`:""}</span><span class="p">${fmt(s[1])}</span></button>`).join("");
+$("svcOpts").addEventListener("click",e=>{const b=e.target.closest(".opt");if(!b)return;const i=+b.dataset.i;sel.has(i)?sel.delete(i):sel.add(i);b.setAttribute("aria-pressed",sel.has(i));total();summary()});
+const total=()=>{const t=[...sel].reduce((a,i)=>a+SERV[i][1],0);$("total").textContent=fmt(t);return t};
+
+// galería
+const G=[["#f4b6c6","Rosa lisa"],["#d63a52","Rojo"],["#6b0f1f","Bordó"],["#8fd3e8","Celeste"],["#2f7fc9","Azul"],["linear-gradient(135deg,#1f6f86,#7fe0e8,#1f6f86)","Cat eye"],["linear-gradient(#f4d6d0 62%,#fff 62%)","Francesa"],["linear-gradient(#fff,#f06aa8)","Degradé"],["#f6f0dc","Lunares"]];
+
+
+// calendario
+function cal(){
+  const y=view.getFullYear(),m=view.getMonth();
+  $("mes").textContent=view.toLocaleDateString("es-AR",{month:"long",year:"numeric"});
+  $("prev").disabled=y===today.getFullYear()&&m===today.getMonth();
+  let h=["L","M","M","J","V","S","D"].map(d=>`<div class="dn">${d}</div>`).join("");
+  const first=(new Date(y,m,1).getDay()+6)%7,days=new Date(y,m+1,0).getDate();
+  for(let i=0;i<first;i++)h+=`<button class="e" disabled></button>`;
+  for(let d=1;d<=days;d++){const dt=new Date(y,m,d);const off=dt<today||dt.getDay()===0;
+    const on=fecha&&+fecha===+dt;
+    h+=`<button data-d="${d}" ${off?"disabled":""} aria-pressed="${!!on}">${d}</button>`}
+  $("cal").innerHTML=h;
+}
+$("prev").onclick=()=>{view=new Date(view.getFullYear(),view.getMonth()-1,1);cal()};
+$("next").onclick=()=>{view=new Date(view.getFullYear(),view.getMonth()+1,1);cal()};
+$("cal").addEventListener("click",e=>{const b=e.target.closest("[data-d]");if(!b||b.disabled)return;fecha=new Date(view.getFullYear(),view.getMonth(),+b.dataset.d);hora=null;cal();slots();summary()});
+cal();
+
+// horarios
+function slots(){
+  const hs=HORAS[fecha.getDay()],now=new Date(),esHoy=+fecha===+today;
+  $("slotHint").textContent=`${DIAS[fecha.getDay()]} ${fecha.getDate()}/${fecha.getMonth()+1}: turnos de 2 horas.`;
+  $("slots").innerHTML=hs.map(h=>{const past=esHoy&&(h<now.getHours()||(h===now.getHours()&&now.getMinutes()>0));
+    return `<button data-h="${h}" ${past?"disabled":""} aria-pressed="${hora===h}">${h}:00 – ${h+2}:00</button>`}).join("");
+}
+$("slots").addEventListener("click",e=>{const b=e.target.closest("[data-h]");if(!b||b.disabled)return;hora=+b.dataset.h;slots();summary()});
+
+// resumen + whatsapp
+const fechaTxt=()=>`${DIAS[fecha.getDay()]} ${fecha.getDate()}/${fecha.getMonth()+1}/${fecha.getFullYear()}`;
+function summary(){
+  const s=$("sum");if(!sel.size&&!fecha){s.hidden=true;return}
+  s.hidden=false;
+  s.textContent=`💅 ${sel.size?[...sel].map(i=>SERV[i][0]).join(", "):"—"}\n📅 ${fecha?fechaTxt():"—"}\n🕘 ${hora!==null?hora+":00 a "+(hora+2)+":00":"—"}\n💰 ${fmt(total())}`;
+}
+$("waLink").onclick=function(ev){const bad=m=>{ev.preventDefault();$("err").textContent=m;return true};
+  const n=$("nombre").value.trim(),e=$("err");
+  if(!sel.size)return bad("Elegí al menos un servicio.");
+  if(!fecha)return bad("Elegí el día del turno.");
+  if(hora===null)return bad("Elegí un horario.");
+  if(n.split(/\s+/).length<2)return bad("Escribí tu nombre y apellido.");
+  e.textContent="";
+  const c=$("coment").value.trim()||"Sin comentarios";
+  const msg=`Hola Delfi! Quiero reservar un turno 💅\n👤 Nombre: ${n}\n💅 Servicio(s): ${[...sel].map(i=>SERV[i][0]).join(", ")}\n💰 Total estimado: ${fmt(total())}\n📅 Fecha: ${fechaTxt()}\n🕘 Horario: ${hora}:00 a ${hora+2}:00\n📝 Comentarios: ${c}${$("foto").files.length?"\n📸 Te mando la foto del diseño en el siguiente mensaje":""}`;
+  const url="https://wa.me/5493425696731?text="+encodeURIComponent(msg);
+  this.href=url;
+};
+
+$("foto").addEventListener("change",e=>{const f=e.target.files[0],p=$("prevFoto"),n=$("fotoNota");
+  if(f){p.src=URL.createObjectURL(f);p.hidden=false;n.hidden=false}else{p.hidden=true;n.hidden=true}});
+
+// tabla horarios
+const orden=[1,2,3,4,5,6,0];
+$("hrs").innerHTML=orden.map(d=>`<tr class="${new Date().getDay()===d?"today":""}"><td>${DIAS[d]}</td><td>${ATIENDE[d]}</td></tr>`).join("");
+</script>
+</body>
+</html>
